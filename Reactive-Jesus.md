@@ -25,7 +25,7 @@ let allowedMoves = coordinates.filter( (x, y) => { /* Чистая функци�
 
 ## Реактивный Иисус (Дат)
 
-```
+```js
 var x = cell(0);
 var y = cell(0);
 
@@ -44,7 +44,7 @@ sum.value; // -> 50 Ничоси! Оно само обновилося!
 
 Плюс можно использовать методы массивов типа `map, filter, reduce`;
 
-```
+```js
 var x = cell().filter(function(value){ 
   return value > 20; 
 });
