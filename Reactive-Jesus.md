@@ -20,3 +20,37 @@ object.coordinates = formula([
 
 ```es6
 let allowedMoves = coordinates.filter( (x, y) => { /* Чистая функция жи есть  */  } )
+
+
+## Реактивный Иисус (Дат)
+
+```
+var x = cell(0);
+var y = cell(0);
+
+var sum = formula([x, y], function(xVal, yVal){
+   return xVal + yVal;
+});
+
+x.value; // -> 0
+y.value; // -> 0
+sum.value; // -> 0
+
+x.value = 20;
+y.value = 30;
+sum.value; // -> 50 Ничоси! Оно само обновилося!
+```
+
+Плюс можно использовать методы массивов типа `map, filter, reduce`;
+
+```
+var x = cell().filter(function(value){ 
+  return value > 20; 
+});
+
+x.value; // -> undefined
+x.value = 10; // попытка задать 10 (оно не проходит по фильтру)
+x.value; // -> undefined (не обновилось)
+x.value = 30;
+x.value; // -> 30 (обновилось)
+```
