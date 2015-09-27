@@ -15,3 +15,8 @@ object.coordinates = formula([
   {x: 0, y: 0}); /* в конце - дефолтные координаты */
 
 ```
+
+Что дает возможность писать декларативно:
+
+```es6
+let allowedMoves = coordinates.filter( (x, y) => { /* Чистая функция жи есть  */  } )
