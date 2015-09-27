@@ -20,6 +20,7 @@ object.coordinates = formula([
 
 ```es6
 let allowedMoves = coordinates.filter( (x, y) => { /* Чистая функция жи есть  */  } )
+```
 
 
 ## Реактивный Иисус (Дат)
